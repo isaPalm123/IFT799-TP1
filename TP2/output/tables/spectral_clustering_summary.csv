@@ -1,0 +1,2 @@
+method,features,accuracy,precision_macro,recall_macro,f1_macro,silhouette
+Spectral Clustering,5,0.6436666666666667,0.7289368970342472,0.6436666666666667,0.6323471484306876,0.3469444882863433

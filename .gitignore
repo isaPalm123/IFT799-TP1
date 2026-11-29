@@ -3,3 +3,5 @@ data/
 .DS_Store
 .venv/
 __pycache__/
+
+TP2/output/tables/kmeans_k3_assignments.csv

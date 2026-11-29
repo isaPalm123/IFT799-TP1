@@ -1,0 +1,4 @@
+Rang,Méthode,Variables,Accuracy,Precision_macro,Recall_macro,F1_macro,Silhouette
+1,K-means amélioré,valence + anger + happiness,0.723367,0.768232,0.723367,0.719899,0.391181
+2,K-means baseline,5 variables,0.708033,0.753626,0.708033,0.703354,0.339596
+3,Spectral Clustering,5 variables,0.6437,0.7289,0.6437,0.6323,0.3469
