@@ -1,0 +1,2 @@
+methode,evaluations,voisins_max,candidats_max,films_communs_min,MAE,RMSE,couverture_voisinage,temps_secondes
+Filtrage collaboratif - Pearson,4994694,20,100,3,0.6738953758389175,0.8712350000312141,0.9986537713821908,281.6091277599335

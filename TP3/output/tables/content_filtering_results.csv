@@ -1,0 +1,2 @@
+methode,evaluations,K_optimal,Silhouette,MAE,RMSE,MAE_baseline_utilisateur,RMSE_baseline_utilisateur,temps_secondes
+Filtrage par contenu - K-means,4994694,2,0.21368857,0.7447124232069491,0.9470615797835427,0.7538159635244166,0.9572292716883865,39.08803987503052

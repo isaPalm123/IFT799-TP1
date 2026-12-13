@@ -5,3 +5,6 @@ data/
 __pycache__/
 
 TP2/output/tables/kmeans_k3_assignments.csv
+# TP3 exclusions
+TP3/data/
+TP3/*.zip
